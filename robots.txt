@@ -1,0 +1,37 @@
+# robots.txt — aaravshah.xyz
+# Updated: 2026-03-14
+
+# ── All bots ───────────────────────────────────
+User-agent: *
+Allow: /
+
+# Block backend / private files
+Disallow: /assets/backend.php
+
+# ── Google ─────────────────────────────────────
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /assets/img/
+Allow: /assets/projects/
+
+# ── Bing ───────────────────────────────────────
+User-agent: Bingbot
+Allow: /
+
+# ── Others ─────────────────────────────────────
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: facebot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+# ── Sitemap ────────────────────────────────────
+Sitemap: https://aaravshah.xyz/sitemap.xml

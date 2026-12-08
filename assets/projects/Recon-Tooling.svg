@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="ffuf-GUI and subfinder-GUI recon tooling">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07121c"/>
+      <stop offset="1" stop-color="#0d2530"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#09c6c0"/>
+      <stop offset="1" stop-color="#00ff88"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g fill="none" stroke="#163848" stroke-width="2">
+    <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M0 600H1200"/>
+    <path d="M150 0V675M300 0V675M450 0V675M600 0V675M750 0V675M900 0V675M1050 0V675"/>
+  </g>
+  <rect x="90" y="80" width="1020" height="515" rx="24" fill="#0b1d28" stroke="#1b4a5b" stroke-width="3"/>
+  <rect x="90" y="80" width="1020" height="70" rx="24" fill="#102b38"/>
+  <circle cx="140" cy="115" r="10" fill="#ff5f57"/><circle cx="175" cy="115" r="10" fill="#febc2e"/><circle cx="210" cy="115" r="10" fill="#28c840"/>
+  <text x="270" y="125" font-family="monospace" font-size="28" fill="#9ad7d5">recon / dashboard</text>
+  <text x="130" y="215" font-family="monospace" font-size="30" font-weight="bold" fill="url(#cyan)">ffuf-GUI</text>
+  <text x="130" y="260" font-family="monospace" font-size="22" fill="#7fb2b8">Web fuzzer with 3 attack modes, live results</text>
+  <text x="130" y="295" font-family="monospace" font-size="22" fill="#7fb2b8">response filtering and 3 export formats</text>
+  <rect x="130" y="330" width="430" height="150" rx="14" fill="#08161f" stroke="#1b4a5b" stroke-width="2"/>
+  <text x="155" y="370" font-family="monospace" font-size="20" fill="#00ff88">200  /admin</text>
+  <text x="155" y="405" font-family="monospace" font-size="20" fill="#09c6c0">301  /backup</text>
+  <text x="155" y="440" font-family="monospace" font-size="20" fill="#ffbd2e">403  /config</text>
+  <text x="620" y="215" font-family="monospace" font-size="30" font-weight="bold" fill="url(#cyan)">subfinder-GUI</text>
+  <text x="620" y="260" font-family="monospace" font-size="22" fill="#7fb2b8">Node.js subdomain scanner with</text>
+  <text x="620" y="295" font-family="monospace" font-size="22" fill="#7fb2b8">live results and structured exports</text>
+  <rect x="620" y="330" width="430" height="150" rx="14" fill="#08161f" stroke="#1b4a5b" stroke-width="2"/>
+  <text x="645" y="370" font-family="monospace" font-size="20" fill="#00ff88">api.target.com</text>
+  <text x="645" y="405" font-family="monospace" font-size="20" fill="#09c6c0">dev.target.com</text>
+  <text x="645" y="440" font-family="monospace" font-size="20" fill="#ffbd2e">staging.target.com</text>
+  <text x="600" y="555" text-anchor="middle" font-family="monospace" font-size="24" fill="#9ad7d5">OPEN-SOURCE RECON TOOLING  •  2025 - 2026</text>
+</svg>

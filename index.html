@@ -1,108 +1,992 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alex Morgan | Portfolio</title>
-    <meta
-      name="description"
-      content="Portfolio site for Alex Morgan — product-focused full-stack developer."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a class="brand" href="#home">Alex Morgan</a>
-        <nav>
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
 
-    <main id="home">
-      <section class="hero container">
-        <p class="eyebrow">FULL-STACK DEVELOPER</p>
-        <h1>I design and build products people love to use.</h1>
-        <p class="lead">
-          I'm Alex, a software engineer focused on accessible interfaces, reliable APIs,
-          and thoughtful product experiences.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">View Projects</a>
-          <a class="btn btn-secondary" href="#contact">Let's Talk</a>
+    <!-- ── Primary SEO ──────────────────────────────────────────── -->
+    <title>Aarav Shah 1311 | Security Researcher &amp; Penetration Tester</title>
+    <meta name="title"       content="Aarav Shah (aaravshah1311) | Global Rank #25 Security Researcher, Penetration Tester &amp; Security Tooling Developer">
+    <meta name="description" content="Aarav Shah is a security researcher and penetration tester with Bugbase Global Rank #25. Cyber Security Lead at GDG SVIT, Founder of 0xRA Hackers, and Hall of Fame recognition from 7 organizations including PhonePe, Tata Motors and Trip.com.">
+    <meta name="keywords"    content="Aarav Shah, aaravshah1311, Aarav Shah 1311, AaravRudhra, Aarav Shah Portfolio, Security Researcher, Penetration Tester, Security Tooling Developer, Bug Bounty Hunter, Ethical Hacker Gujarat, Ethical Hacker Vadodara, Global Rank 25 Hacker, Bugbase Global Rank 25, GDG SVIT Cyber Security Lead, 0xRA Hackers, 0xRA, SVIT Vasad, Diploma Computer Engineering, CGPA 9.27, Gujarat, PhonePe Hall of Fame, Tata Motors Hall of Fame, Trip.com Hall of Fame, Airmeet Hall of Fame, Acko Hall of Fame, Defronix, GTU Hall of Fame, Web Application Security, VAPT, OWASP Top 10, Burp Suite, Nmap, ffuf, subfinder, Kali Linux, Python, Flask, Node.js, Express, Socket.IO, PostgreSQL, MongoDB, GCP, AWS, Agent-2, ffuf-GUI, subfinder-GUI, Pentest-Pro, Trade-X, pyterminal-emulator, Mecia Hacks 3.0, Aarav Shah GitHub, Aarav Shah LinkedIn">
+
+    <meta name="author"          content="Aarav Shah (aaravshah1311)">
+    <meta name="robots"          content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot"       content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="bingbot"         content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="language"        content="English">
+    <meta name="revisit-after"   content="5 days">
+    <meta name="rating"          content="general">
+    <meta name="category"        content="Technology, Cybersecurity, Web Development, Portfolio">
+    <meta name="classification"  content="Portfolio">
+    <meta name="coverage"        content="Worldwide">
+    <meta name="target"          content="all">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized"  content="320">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- ── Canonical ────────────────────────────────────────────── -->
+    <link rel="canonical" href="https://aaravshah.xyz/">
+
+    <!-- ── Geo ──────────────────────────────────────────────────── -->
+    <meta name="geo.region"    content="IN-GJ">
+    <meta name="geo.placename" content="Vadodara, Gujarat, India">
+    <meta name="geo.position"  content="22.3072;73.1812">
+    <meta name="ICBM"          content="22.3072, 73.1812">
+
+    <!-- ── Theme / PWA ──────────────────────────────────────────── -->
+    <meta name="theme-color"                          content="#09c6c0">
+    <meta name="msapplication-TileColor"              content="#09c6c0">
+    <meta name="msapplication-navbutton-color"        content="#09c6c0">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-capable"         content="yes">
+    <meta name="apple-mobile-web-app-title"           content="Aarav Shah">
+    <meta name="application-name"                     content="Aarav Shah Portfolio">
+    <meta name="mobile-web-app-capable"               content="yes">
+
+    <!-- ── Open Graph ───────────────────────────────────────────── -->
+    <meta property="og:type"             content="profile">
+    <meta property="og:site_name"        content="Aarav Shah — Ethical Hacker Portfolio">
+    <meta property="og:url"              content="https://aaravshah.xyz/">
+    <meta property="og:title"            content="Aarav Shah (aaravshah1311) | Global Rank #25 Security Researcher &amp; Penetration Tester">
+    <meta property="og:description"      content="Portfolio of Aarav Shah (aaravshah1311) — Global Rank #25 on Bugbase, Cyber Security Lead at GDG SVIT, Founder of the 3,500+-member 0xRA Hackers community. Hall of Fame: PhonePe, Tata Motors, Trip.com, Airmeet, Acko, Defronix, GTU.">
+    <meta property="og:image"            content="https://aaravshah.xyz/assets/img/logo.jpg">
+    <meta property="og:image:secure_url" content="https://aaravshah.xyz/assets/img/logo.jpg">
+    <meta property="og:image:type"       content="image/jpeg">
+    <meta property="og:image:width"      content="1200">
+    <meta property="og:image:height"     content="630">
+    <meta property="og:image:alt"        content="Aarav Shah (aaravshah1311) — Global Rank #25 Security Researcher and Penetration Tester from Gujarat, India">
+    <meta property="og:locale"           content="en_IN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="profile:first_name"  content="Aarav">
+    <meta property="profile:last_name"   content="Shah">
+    <meta property="profile:username"    content="aaravshah1311">
+
+    <!-- ── Twitter / X ──────────────────────────────────────────── -->
+    <meta name="twitter:card"        content="summary_large_image">
+    <meta name="twitter:site"        content="@aaravshah1311">
+    <meta name="twitter:creator"     content="@aaravshah1311">
+    <meta name="twitter:url"         content="https://aaravshah.xyz/">
+    <meta name="twitter:title"       content="Aarav Shah (aaravshah1311) | Top-Ranked Security Researcher">
+    <meta name="twitter:description" content="Discover Aarav Shah (aaravshah1311) — Global Rank #25 on Bugbase, security tooling developer, GDG SVIT Cyber Lead, and Diploma Computer Engineering student.">
+    <meta name="twitter:image"       content="https://aaravshah.xyz/assets/img/logo.jpg">
+    <meta name="twitter:image:alt"   content="Aarav Shah (aaravshah1311) — Ethical Hacker and Developer Portfolio">
+
+    <!-- ── Preconnect / DNS Prefetch ────────────────────────────── -->
+    <link rel="preconnect"   href="https://fonts.googleapis.com">
+    <link rel="preconnect"   href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect"   href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <link rel="dns-prefetch" href="https://formsubmit.co">
+
+    <!-- ── Favicon ──────────────────────────────────────────────── -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><filter id=%22glow%22><feDropShadow dx=%220%22 dy=%220%22 stdDeviation=%224%22 flood-color=%22%2300E5FF%22 flood-opacity=%221%22/></filter></defs><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23050505%22 stroke=%22%2300E5FF%22 stroke-width=%226%22 filter=%22url(%23glow)%22/><text x=%2250%22 y=%2250%22 font-family=%22monospace%22 font-weight=%22bold%22 font-size=%2270%22 fill=%22%2300E5FF%22 text-anchor=%22middle%22 dy=%22.35em%22 filter=%22url(%23glow)%22>A</text></svg>" type="image/svg+xml">
+
+    <!-- ── JSON-LD Structured Data ──────────────────────────────── -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://aaravshah.xyz/#person",
+          "name": "Aarav Shah",
+          "alternateName": ["Aarav Shah 1311", "Aarav 1311", "AaravRudhra", "aaravshah1311"],
+          "url": "https://aaravshah.xyz/",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://aaravshah.xyz/assets/img/logo.jpg",
+            "width": 1200,
+            "height": 630,
+            "caption": "Aarav Shah (aaravshah1311) — Global Rank #25 Ethical Hacker and Full Stack Developer"
+          },
+          "jobTitle": ["Security Researcher", "Penetration Tester", "Security Tooling Developer", "Bug Bounty Hunter", "Cybersecurity Lead"],
+          "description": "Security researcher and Computer Engineering student (CGPA 9.27) who thinks like an attacker and builds like a defender. Global Rank #25 on Bugbase with Hall of Fame recognition from 7 organizations including PhonePe, Tata Motors and Trip.com. Cyber Security Lead at GDG SVIT and Founder of the 3,500+-member 0xRA Hackers community.",
+          "email": "ap.aaravshah1311@gmail.com",
+          "telephone": "+919426705633",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Vadodara",
+            "addressRegion": "Gujarat",
+            "postalCode": "391410",
+            "addressCountry": "IN"
+          },
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "name": "Google Developer Groups SVIT",
+              "alternateName": "GDG SVIT",
+              "url": "https://gdg.community.dev/gdg-on-campus-sardar-vallabhbhai-patel-institute-of-technology-vasad-india/"
+            },
+            {
+              "@type": "Organization",
+              "name": "0xRA Hackers",
+              "alternateName": "0xRA",
+              "description": "Ethical hacking community with 3,500+ members founded and led by Aarav Shah (aaravshah1311), mentoring beginners in web application security and responsible disclosure.",
+              "founder": { "@id": "https://aaravshah.xyz/#person" }
+            }
+          ],
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Sardar Vallabhbhai Patel Institute of Technology",
+            "alternateName": "SVIT Vasad",
+            "url": "https://svitvasad.ac.in/",
+            "parentOrganization": {
+              "@type": "CollegeOrUniversity",
+              "name": "Gujarat Technological University",
+              "alternateName": "GTU",
+              "url": "https://www.gtu.ac.in/"
+            }
+          },
+          "knowsAbout": [
+            "Penetration Testing", "Vulnerability Assessment (VAPT)", "Bug Bounty", "Cybersecurity",
+            "Web Application Security", "Application Security", "Vulnerability Research",
+            "OWASP Top 10", "Network Security", "IoT Security", "Responsible Disclosure",
+            "Burp Suite", "Nmap", "ffuf", "subfinder", "Kali Linux",
+            "Python", "JavaScript", "PHP", "SQL", "Flask", "Node.js", "Express",
+            "Socket.IO", "REST APIs", "MySQL", "PostgreSQL", "MongoDB", "SQLite",
+            "Google Cloud Platform", "AWS", "Git", "GitHub", "Linux"
+          ],
+          "award": [
+            "Global Rank #25 on Bugbase",
+            "Hall of Fame — 7 organizations: PhonePe, Tata Motors, Airmeet, ACKO, Defronix, GTU and Trip.com",
+            "Trip.com Hall of Fame — $200 bounty for a stored XSS vulnerability",
+            "GTU Hall of Fame — 2 authentication bypass vulnerabilities on the GTU portal",
+            "PhonePe Hall of Fame — $250 Bug Bounty",
+            "Hall of Fame & Appreciation Letter — Defronix Security (2 critical LEA vulnerabilities)",
+            "2nd Rank — Mecia Hacks 3.0, SVIT Vasad (Agent-2, 2026)",
+            "Top Projects — GDG Baroda 2026 (Agent-2)",
+            "CGPA 9.27 — Diploma in Computer Engineering, SVIT Vasad"
+          ],
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "CGPA 9.27 — Diploma in Computer Engineering",
+              "credentialCategory": "Academic Achievement",
+              "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Sardar Vallabhbhai Patel Institute of Technology (SVIT Vasad)" }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Web Application Penetration Testing — GUVI",
+              "credentialCategory": "Professional Certification"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Python Programming — GUVI",
+              "credentialCategory": "Professional Certification"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Google Cloud Skills Boost — Diamond League (150+ labs, 16 Credly badges)",
+              "credentialCategory": "Professional Certification"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Web Development — AIITA (ID GJ/009/796)",
+              "credentialCategory": "Professional Certification"
+            }
+          ],
+          "sameAs": [
+            "https://github.com/aaravshah1311",
+            "https://in.linkedin.com/in/aaravshah1311",
+            "https://bugbase.ai/profile/aaravrudra0806",
+            "https://twitter.com/aaravshah1311",
+            "https://pypi.org/user/aaravshah1311/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://aaravshah.xyz/#website",
+          "url": "https://aaravshah.xyz/",
+          "name": "Aarav Shah — Security Researcher & Penetration Tester Portfolio",
+          "alternateName": "aaravshah1311 Portfolio",
+          "description": "Official portfolio of Aarav Shah (aaravshah1311), Global Rank #25 Security Researcher, Penetration Tester and open-source security tooling developer from Gujarat, India.",
+          "publisher": { "@id": "https://aaravshah.xyz/#person" },
+          "inLanguage": "en-IN",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://aaravshah.xyz/?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://aaravshah.xyz/#webpage",
+          "url": "https://aaravshah.xyz/",
+          "name": "Aarav Shah (aaravshah1311) | Global Rank #25 Security Researcher & Penetration Tester",
+          "isPartOf": { "@id": "https://aaravshah.xyz/#website" },
+          "about": { "@id": "https://aaravshah.xyz/#person" },
+          "description": "Explore the portfolio of Aarav Shah (aaravshah1311) — Global Rank #25 on Bugbase, Cyber Security Lead at GDG SVIT, Founder of 0xRA Hackers, and builder of open-source security tooling.",
+          "inLanguage": "en-IN",
+          "dateModified": "2026-11-27T10:30:00+05:30",
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home",         "item": "https://aaravshah.xyz/" },
+              { "@type": "ListItem", "position": 2, "name": "About",        "item": "https://aaravshah.xyz/#about" },
+              { "@type": "ListItem", "position": 3, "name": "Skills",       "item": "https://aaravshah.xyz/#skills" },
+              { "@type": "ListItem", "position": 4, "name": "Certifications", "item": "https://aaravshah.xyz/#certifications" },
+              { "@type": "ListItem", "position": 5, "name": "Hall of Fame", "item": "https://aaravshah.xyz/#achievements" },
+              { "@type": "ListItem", "position": 6, "name": "Projects",     "item": "https://aaravshah.xyz/#projects" },
+              { "@type": "ListItem", "position": 7, "name": "Contact",      "item": "https://aaravshah.xyz/#contact" }
+            ]
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "mainEntity": { "@id": "https://aaravshah.xyz/#person" },
+          "url": "https://aaravshah.xyz/",
+          "name": "Aarav Shah (aaravshah1311) — Security Researcher Portfolio",
+          "dateModified": "2026-11-27T10:30:00+05:30"
+        },
+        {
+          "@type": "ItemList",
+          "name": "Projects by Aarav Shah",
+          "description": "Featured software and security-tooling projects built by Aarav Shah (aaravshah1311) — Security Researcher and Penetration Tester from Gujarat, India.",
+          "url": "https://aaravshah.xyz/#projects",
+          "numberOfItems": 10,
+          "itemListElement": [
+            {
+              "@type": "ListItem", "position": 1,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Agent-2 — AI Agent for Coding & Security Testing",
+                "description": "18-tool open-source autonomous agent with CLI, web UI, persistent memory and 2,670 tests; 160+ GitHub stars and 30+ forks. 2nd place at Mecia Hacks 3.0.",
+                "applicationCategory": "DeveloperApplication",
+                "operatingSystem": "Web, CLI",
+                "programmingLanguage": ["Python", "Flask", "Socket.IO", "SQLite"],
+                "url": "https://github.com/aaravshah1311/Agent-2",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/Agent2.webp"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 2,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "ffuf-GUI & subfinder-GUI — Recon Tooling",
+                "description": "Open-source web-based fuzzer and Node.js subdomain scanner with 3 attack modes, live results, response filtering and 3 export formats.",
+                "applicationCategory": "SecurityApplication",
+                "operatingSystem": "Web",
+                "programmingLanguage": ["JavaScript", "Node.js", "ffuf", "subfinder"],
+                "url": "https://github.com/aaravshah1311/ffuf-GUI",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/Recon-Tooling.svg"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 3,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Pentest-Pro",
+                "description": "Recon and methodology dashboard covering 6 vulnerability classes with copy-ready commands for structured penetration testing.",
+                "applicationCategory": "SecurityApplication",
+                "operatingSystem": "Web",
+                "programmingLanguage": ["HTML5", "CSS", "JavaScript", "JSON"],
+                "url": "https://github.com/aaravshah1311/Pentest-Pro",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/Pentest-Pro.webp"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 4,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Trade-X — Trading Simulator",
+                "description": "3-screen event trading simulator with auctions, luck rounds and real-time Socket.IO sync, built with Node.js, Express and MySQL.",
+                "applicationCategory": "WebApplication",
+                "operatingSystem": "Web",
+                "programmingLanguage": ["Node.js", "Express", "MySQL", "Socket.IO", "JavaScript"],
+                "url": "https://github.com/aaravshah1311/Trade-X",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/Trade-X.webp"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 5,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "pyterminal-emulator",
+                "description": "Linux-style terminal for Windows with 27 Unix commands, root/guest roles and a published PyPI package.",
+                "applicationCategory": "DeveloperApplication",
+                "operatingSystem": "Windows",
+                "programmingLanguage": ["Python"],
+                "url": "https://pypi.org/project/pyterminal-emulator/",
+                "downloadUrl": "https://pypi.org/project/pyterminal-emulator/",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/pyterminal-emulator.webp"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 6,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Event-Management System",
+                "description": "Highly secure Node.js & MySQL event management system with admin dashboard, real-time logs and attendance tracking, built for a 5-day event in Ahmedabad.",
+                "applicationCategory": "WebApplication",
+                "operatingSystem": "Web",
+                "programmingLanguage": ["Node.js", "MySQL", "JavaScript", "HTML5", "CSS"],
+                "url": "https://github.com/aaravshah1311/Event-Managemet",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/Event-Managemet.webp"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 7,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Agrointel",
+                "description": "ML-based full-stack crop advisory web application for SIH 2025 with weather insights and crop recommendations using Node.js and MySQL.",
+                "applicationCategory": "WebApplication",
+                "operatingSystem": "Web",
+                "programmingLanguage": ["Node.js", "MySQL", "JavaScript"],
+                "url": "https://github.com/aaravshah1311/Agrointel",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/Agrointel.webp"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 8,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Institute-ERP",
+                "description": "Secure Node.js and Express ERP system with role-based dashboards, attendance tracking and Helmet-hardened MySQL storage.",
+                "applicationCategory": "WebApplication",
+                "operatingSystem": "Web",
+                "programmingLanguage": ["Node.js", "Express", "MySQL", "JavaScript"],
+                "url": "https://github.com/aaravshah1311/Institute-ERP",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/Institute-ERP.webp"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 9,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Shalibhadra Traders",
+                "description": "Responsive business website for an Indian spices and oilseeds export company, built for international outreach.",
+                "applicationCategory": "WebApplication",
+                "operatingSystem": "Web",
+                "programmingLanguage": ["HTML5", "CSS", "JavaScript"],
+                "url": "https://aaravshah1311.github.io/Shalibhadra-Traders",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/Shalibhadra-Traders.webp"
+              }
+            },
+            {
+              "@type": "ListItem", "position": 10,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "E-Shop",
+                "description": "Browser-based billing solution for retail shops with itemized billing and printable invoices — Aarav's first complete project.",
+                "applicationCategory": "WebApplication",
+                "operatingSystem": "Web",
+                "programmingLanguage": ["HTML5", "CSS", "JavaScript"],
+                "url": "https://aaravshah1311.github.io/E-Shop",
+                "author": { "@id": "https://aaravshah.xyz/#person" },
+                "image": "https://aaravshah.xyz/assets/projects/E-Shop.webp"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who is Aarav Shah (aaravshah1311)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aarav Shah (aaravshah1311) is a security researcher, penetration tester and open-source security tooling developer from Gujarat, India. He holds Global Rank #25 on Bugbase, serves as Cyber Security Lead at GDG SVIT, and founded 0xRA Hackers. He is pursuing a Diploma in Computer Engineering at SVIT Vasad with a CGPA of 9.27."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is 0xRA Hackers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "0xRA Hackers is an ethical hacking community founded and led by Aarav Shah (aaravshah1311) with 3,500+ members. It focuses on web application security, penetration testing and responsible disclosure, with beginners mentored by the community."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which companies have recognised Aarav Shah for security research?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aarav Shah has Hall of Fame recognition from 7 organizations — PhonePe ($250 bug bounty), Tata Motors, Airmeet, ACKO, Defronix, GTU (2 authentication bypass vulnerabilities on the GTU portal) and Trip.com (stored XSS with a $200 bounty). He was also invited to private security-testing programs by HDFC Bank, Flipkart, Locus and ClearTax."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Aarav Shah's global hacker rank?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aarav Shah holds Global Rank #25 on Bugbase, earned by responsibly reporting real-world security vulnerabilities."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I hire or contact Aarav Shah?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aarav Shah is open to bug bounty programs, penetration testing, security research and development collaborations. Contact him at ap.aaravshah1311@gmail.com or +91 9426705633."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What technologies does Aarav Shah work with?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aarav Shah works with Python, JavaScript, PHP, SQL, Flask, Node.js, Express, Socket.IO, REST APIs, MySQL, PostgreSQL, MongoDB, Google Cloud Platform, AWS, Git and Linux. In security he uses Burp Suite, Nmap, ffuf, subfinder, Kali Linux and OWASP Top 10 methodology."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What certifications does Aarav Shah hold?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aarav Shah holds Web Application Penetration Testing and Python Programming certifications from GUVI, Google Cloud Skills Boost Diamond League with 150+ labs and 16 Credly skill badges, and a Web Development certification from AIITA (ID GJ/009/796)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What open-source security tools has Aarav Shah built?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aarav Shah built Agent-2 (an 18-tool autonomous AI agent with 160+ GitHub stars), ffuf-GUI and subfinder-GUI recon tooling, Pentest-Pro, Trade-X and pyterminal-emulator, which is published on PyPI."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css?v=20261127-4">
+
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    
+    <div id="preloader" role="status" aria-label="Loading Aarav Shah Portfolio">
+        <div class="loader-content">
+            <div class="loader" aria-hidden="true"></div>
+            <svg class="loader-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Aarav Shah Logo">
+                <title>Aarav Shah (aaravshah1311)</title>
+                <rect width="100" height="100" rx="20" fill="transparent" stroke="#00E5ff" stroke-width="5"/>
+                <text x="50" y="50" font-family="monospace" font-weight="bold" font-size="70" fill="#00E5ff" text-anchor="middle" dy=".35em">A</text>
+            </svg>
         </div>
-      </section>
-
-      <section class="section container" id="about">
-        <h2>About Me</h2>
-        <p>
-          I have 5+ years of experience shipping web applications from idea to production.
-          I enjoy collaborating with founders and product teams to solve messy real-world
-          problems with clean, maintainable code.
-        </p>
-      </section>
-
-      <section class="section container" id="projects">
-        <h2>Featured Projects</h2>
-        <div class="grid cards">
-          <article class="card">
-            <h3>FlowBoard</h3>
-            <p>
-              A collaborative planning app with real-time updates and drag-and-drop workflow
-              management.
-            </p>
-            <p class="stack">React · Node.js · PostgreSQL</p>
-          </article>
-          <article class="card">
-            <h3>Pulse Analytics</h3>
-            <p>
-              Dashboard platform for tracking growth and engagement metrics across marketing
-              channels.
-            </p>
-            <p class="stack">Next.js · TypeScript · Supabase</p>
-          </article>
-          <article class="card">
-            <h3>ShopSmart API</h3>
-            <p>
-              High-performance commerce backend powering product catalog, checkout, and order
-              fulfillment.
-            </p>
-            <p class="stack">Go · Redis · Kubernetes</p>
-          </article>
+    </div>
+    <div class="progress-container" role="progressbar" aria-label="Page scroll progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    
+    <nav aria-label="Main Navigation" itemscope itemtype="https://schema.org/SiteNavigationElement">
+        <a href="#" class="logo" aria-label="Aarav Shah — Back to top">Aarav<span>.</span></a>
+        
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#home"         aria-label="Go to Home section">Home</a></li>
+                <li><a href="#about"        aria-label="Go to About section">About</a></li>
+                <li><a href="#skills"       aria-label="Go to Skills section">Skills</a></li>
+                <li><a href="#certifications" aria-label="Go to Certifications section">Certifications</a></li>
+                <li><a href="#achievements" aria-label="Go to Hall of Fame section">Hall of Fame</a></li>
+                <li><a href="#projects"     aria-label="Go to Projects section">Projects</a></li>
+                <li><a href="#contact"      aria-label="Go to Contact section">Contact</a></li>
+                <li class="mobile-only" style="margin-top: 10px;"><a href="aaravshah1311_Resume.pdf?v=20261127-4" class="mobile-resume-btn" download aria-label="Download Aarav Shah CV PDF">Download CV</a></li>
+                <li class="mobile-only"><a href="Aarav_Shah_Resume_ATS.pdf?v=20261127-4" class="mobile-resume-btn" download aria-label="Download Aarav Shah ATS CV PDF">Download ATS CV</a></li>
+            </ul>
+            
+            <div class="action-container">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark or Light Mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <a href="aaravshah1311_Resume.pdf?v=20261127-4" class="resume-btn" download target="_blank" rel="noopener noreferrer" aria-label="Download Aarav Shah's Resume PDF">Download CV</a>
+                <a href="Aarav_Shah_Resume_ATS.pdf?v=20261127-4" class="resume-btn" style="margin-left:10px;" download target="_blank" rel="noopener noreferrer" aria-label="Download Aarav Shah's ATS-friendly Resume PDF">ATS CV</a>
+                <div class="hamburger" aria-label="Open Menu" aria-expanded="false" role="button" tabindex="0">
+                    <span class="bar" aria-hidden="true"></span>
+                    <span class="bar" aria-hidden="true"></span>
+                    <span class="bar" aria-hidden="true"></span>
+                </div>
+            </div>
         </div>
-      </section>
+    </nav>
 
-      <section class="section container" id="skills">
-        <h2>Skills</h2>
-        <ul class="skills-list">
-          <li>TypeScript / JavaScript</li>
-          <li>React, Next.js, and Tailwind CSS</li>
-          <li>Node.js, Express, and REST APIs</li>
-          <li>PostgreSQL, MongoDB, and Redis</li>
-          <li>AWS, Docker, and CI/CD</li>
-          <li>Testing with Playwright and Vitest</li>
-        </ul>
-      </section>
+    <!-- ── Hero ──────────────────────────────────────────────────── -->
+    <section id="home" class="hero" aria-label="Aarav Shah Introduction"
+             itemscope itemtype="https://schema.org/Person">
+        <meta itemprop="name"        content="Aarav Shah">
+        <meta itemprop="alternateName" content="aaravshah1311">
+        <meta itemprop="url"         content="https://aaravshah.xyz/">
+        <meta itemprop="jobTitle"    content="Security Researcher, Penetration Tester, Security Tooling Developer">
+        <meta itemprop="image"       content="https://aaravshah.xyz/assets/img/logo.jpg">
 
-      <section class="section container contact" id="contact">
-        <h2>Contact</h2>
-        <p>
-          Interested in working together? Reach out and let's build something impactful.
-        </p>
-        <a class="btn btn-primary" href="mailto:alex@example.com">alex@example.com</a>
-      </section>
-    </main>
-  </body>
+        <div class="hero-text" data-aos="fade-right">
+            <h2>&lt;<span class="typing-text" aria-live="polite"></span><span class="typing-cursor" aria-hidden="true"></span> /&gt;</h2>
+            <h1>Hello, I'm <br><span itemprop="name">Aarav Shah</span></h1>
+            <p itemprop="description"><strong>Global Rank #25 on Bugbase</strong> and <strong>Cyber Security Lead at GDG SVIT</strong>, Aarav Shah (aaravshah1311) is a Security Researcher &amp; Penetration Tester and the Founder of the <strong>3,500+-member 0xRA Hackers</strong> community. Hall of Fame recognition from 7 organizations, building open-source security tooling while pursuing a Diploma in Computer Engineering at SVIT Vasad.</p>
+            <div class="social-icons" role="list" aria-label="Aarav Shah Social Links">
+                <a href="https://in.linkedin.com/in/aaravshah1311" target="_blank" rel="noopener noreferrer" aria-label="Aarav Shah LinkedIn Profile" title="LinkedIn — Aarav Shah" role="listitem" itemprop="sameAs"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/aaravshah1311" target="_blank" rel="noopener noreferrer" aria-label="Aarav Shah GitHub (aaravshah1311)" title="GitHub — aaravshah1311" role="listitem" itemprop="sameAs"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://bugbase.ai/profile/aaravrudra0806" target="_blank" rel="noopener noreferrer" aria-label="Aarav Shah BugBase Profile — Global Rank #25" title="BugBase — Global Rank #25" role="listitem" itemprop="sameAs"><i class="fas fa-bug" aria-hidden="true"></i></a>
+                <a href="mailto:ap.aaravshah1311@gmail.com" aria-label="Email Aarav Shah at ap.aaravshah1311@gmail.com" title="Email Aarav Shah" role="listitem" itemprop="email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <div class="rank-badge" data-aos="zoom-in" data-aos-delay="500"
+             aria-label="BugBase Global Hacker Rank 25" role="img" title="Aarav Shah — BugBase Global Rank #25">
+            <h3>#<span class="counter" data-target="25">0</span></h3>
+            <p>Global Hacker Rank</p>
+        </div>
+    </section>
+
+    <!-- ── About ─────────────────────────────────────────────────── -->
+    <section id="about" aria-label="About Aarav Shah">
+        <header class="section-header" data-aos="fade-up"><h2>About <span>Aarav Shah</span></h2></header>
+        <article class="about-container" data-aos="fade-up"
+                 itemscope itemtype="https://schema.org/Person" itemprop="mainEntity">
+            <div class="about-text">
+                <div class="desktop-only">
+                    <p>I am <strong itemprop="name">Aarav Shah (aaravshah1311)</strong>, a security researcher and penetration tester who thinks like an attacker and builds like a defender. Ranked <strong>#25 globally on Bugbase</strong>, I identify critical vulnerabilities through responsible disclosure and build open-source Python/Node.js security tooling for web application security, reconnaissance and vulnerability assessment.</p>
+                    <p>My work spans offensive security and secure engineering — penetration testing, VAPT, OWASP Top 10, Burp Suite, Nmap, ffuf and subfinder on one side, and Python, Flask, Node.js, Express, Socket.IO, MySQL, PostgreSQL and MongoDB on the other. I have shipped tools including Agent-2, ffuf-GUI, subfinder-GUI, Pentest-Pro and the PyPI-published pyterminal-emulator.</p>
+                    <p>Alongside engineering, I serve as <strong>Cyber Security Lead and Technical Speaker at GDG SVIT</strong>, delivering hands-on workshops to 100+ participants, and lead the <strong>3,500+-member 0xRA Hackers</strong> community, mentoring beginners in web security and responsible disclosure. I have been recognized in the Hall of Fame of 7 organizations, including PhonePe, Tata Motors and Trip.com.</p>
+                    <p>I am currently pursuing a <strong>Diploma in Computer Engineering at SVIT Vasad (2024–2027, expected)</strong> with a CGPA of 9.27, backed by certifications in web application penetration testing, Python programming and Google Cloud (150+ labs, 16 skill badges). Communication, leadership, adaptability, attention to detail and critical thinking drive everything I do.</p>
+                </div>
+                <div class="mobile-only">
+                    <p>I am <strong>Aarav Shah (aaravshah1311)</strong>, a security researcher and penetration tester ranked <strong>#25 globally on Bugbase</strong>, building open-source Python/Node.js security tooling.</p>
+                    <p>I serve as Cyber Security Lead at <strong>GDG SVIT</strong> and lead the <strong>3,500+-member 0xRA Hackers</strong> community. Hall of Fame recognition from 7 organizations, including PhonePe, Tata Motors and Trip.com. CGPA 9.27 at SVIT Vasad.</p>
+                </div>
+                <div class="stat-box" role="list" aria-label="Aarav Shah Key Statistics">
+                    <div class="stat" role="listitem"><h3>#<span class="counter" data-target="25">0</span></h3><p>Global Rank (Bugbase)</p></div>
+                    <div class="stat" role="listitem"><h3><span class="counter" data-target="7">0</span></h3><p>Hall of Fame Orgs</p></div>
+                    <div class="stat" role="listitem"><h3><span class="counter" data-target="3500">0</span>+</h3><p>Community Members</p></div>
+                    <div class="stat" role="listitem"><h3>9.27</h3><p>CGPA</p></div>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- ── Skills ────────────────────────────────────────────────── -->
+    <section id="skills" aria-label="Aarav Shah Technical Skills Arsenal">
+        <header class="section-header" data-aos="fade-up"><h2>My <span>Arsenal</span></h2></header>
+        <div class="skills-grid" role="list" aria-label="Technical skills of Aarav Shah">
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Python"><i class="fab fa-python" style="color: #3776ab;" aria-hidden="true"></i><h3>Python</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="JavaScript"><i class="fab fa-js" style="color: #f7df1e;" aria-hidden="true"></i><h3>JavaScript</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="PHP"><i class="fab fa-php" style="color: #777bb3;" aria-hidden="true"></i><h3>PHP</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="SQL"><i class="fas fa-database" style="color: #00d4ff;" aria-hidden="true"></i><h3>SQL</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Flask"><i class="fas fa-flask" style="color: #ffffff;" aria-hidden="true"></i><h3>Flask</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Node.js and Express"><i class="fab fa-node-js" style="color: #6cc24a;" aria-hidden="true"></i><h3>Node.js / Express</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Socket.IO and REST APIs"><i class="fas fa-server" style="color: #09c6c0;" aria-hidden="true"></i><h3>Socket.IO / APIs</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="MySQL"><i class="fas fa-database" style="color: #00758f;" aria-hidden="true"></i><h3>MySQL</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="PostgreSQL"><i class="fas fa-database" style="color: #336791;" aria-hidden="true"></i><h3>PostgreSQL</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="MongoDB"><i class="fas fa-database" style="color: #47A248;" aria-hidden="true"></i><h3>MongoDB</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Penetration Testing and VAPT"><i class="fas fa-shield-alt" style="color: #00ff88;" aria-hidden="true"></i><h3>Pentesting / VAPT</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Web Application Security and OWASP Top 10"><i class="fas fa-lock" style="color: #ffbd2e;" aria-hidden="true"></i><h3>AppSec / OWASP</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Recon tools: Burp Suite, Nmap, ffuf and subfinder"><i class="fas fa-crosshairs" style="color: #ff6b6b;" aria-hidden="true"></i><h3>Recon Tools</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Kali Linux and Linux"><i class="fas fa-terminal" style="color: #00d4ff;" aria-hidden="true"></i><h3>Kali / Linux</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Google Cloud Platform, 150+ labs"><img src="assets/img/GCP-logo.png" alt="Google Cloud Platform (GCP) — 150+ hands-on labs" style="height: 55px; margin-bottom: 10px; object-fit: contain;" width="55" height="55" loading="lazy" decoding="async"><h3>Google Cloud</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Amazon Web Services"><i class="fab fa-aws" style="color: #ff9900;" aria-hidden="true"></i><h3>AWS</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="IoT Security"><i class="fas fa-network-wired" style="color: #00d4ff;" aria-hidden="true"></i><h3>IoT Security</h3></div>
+            <div class="skill-card" data-aos="flip-left" role="listitem" aria-label="Git, GitHub and Bootstrap 5"><i class="fab fa-git-alt" style="color: #f34f29;" aria-hidden="true"></i><h3>Git / GitHub</h3></div>
+        </div>
+    </section>
+
+    <!-- ── Certifications ─────────────────────────────────────────── -->
+    <section id="certifications" aria-label="Aarav Shah Certifications and Continuous Learning">
+        <header class="section-header" data-aos="fade-up"><h2>Certifications <span>&amp; Learning</span></h2></header>
+        <div class="skills-grid" role="list" aria-label="Certifications earned by Aarav Shah">
+            <a class="skill-card" href="https://www.guvi.in/share-certificate/5Z3y71O52A4K422p7e" target="_blank" rel="noopener noreferrer" data-aos="flip-left" role="listitem" aria-label="Verify Aarav Shah's Web Application Penetration Testing certificate from GUVI" title="Verify GUVI certificate"><i class="fas fa-shield-alt" style="color: #00ff88;" aria-hidden="true"></i><h3>Web App Penetration Testing</h3><p class="cert-meta">GUVI</p></a>
+            <a class="skill-card" href="https://www.guvi.in/share-certificate/1751j373OJ17GrP06l" target="_blank" rel="noopener noreferrer" data-aos="flip-left" role="listitem" aria-label="Verify Aarav Shah's Python Programming certificate from GUVI" title="Verify GUVI certificate"><i class="fab fa-python" style="color: #3776ab;" aria-hidden="true"></i><h3>Python Programming</h3><p class="cert-meta">GUVI</p></a>
+            <a class="skill-card" href="https://www.skills.google/public_profiles/b0eb7c84-b96f-4f28-a07e-6ade249cd922" target="_blank" rel="noopener noreferrer" data-aos="flip-left" role="listitem" aria-label="Verify Aarav Shah's Google Cloud Skills Boost profile and 150+ labs" title="Verify Google Cloud profile"><i class="fas fa-cloud" style="color: #4285f4;" aria-hidden="true"></i><h3>Cloud Skills Boost</h3><p class="cert-meta">Diamond League · 150+ labs</p></a>
+            <a class="skill-card" href="https://www.credly.com/users/aaravshah1311/" target="_blank" rel="noopener noreferrer" data-aos="flip-left" role="listitem" aria-label="Verify Aarav Shah's 16 Google Cloud Skill Badges on Credly" title="Verify Credly badges"><i class="fas fa-award" style="color: #FFCA28;" aria-hidden="true"></i><h3>16 Skill Badges</h3><p class="cert-meta">Credly · Google Cloud</p></a>
+            <a class="skill-card" href="https://www.aiita.in/" target="_blank" rel="noopener noreferrer" data-aos="flip-left" role="listitem" aria-label="Web Development certification from AIITA with ID GJ/009/796 — open AIITA website" title="View AIITA"><i class="fas fa-code" style="color: #09c6c0;" aria-hidden="true"></i><h3>Web Development</h3><p class="cert-meta">AIITA · ID GJ/009/796</p></a>
+        </div>
+    </section>
+
+    <!-- ── Hall of Fame ───────────────────────────────────────────── -->
+    <section id="achievements" aria-label="Aarav Shah Hall of Fame and Achievements">
+        <header class="section-header" data-aos="fade-up"><h2>Hall of Fame <span>&amp; Achievements</span></h2></header>
+        <div class="projects-grid" role="list" aria-label="Aarav Shah Hall of Fame entries">
+
+            <article class="project-card" data-aos="fade-up" role="listitem"
+                     style="--proof-img: url('img/Bugbase-proof.png');"
+                     aria-label="BugBase Global Rank 25 — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/Bugbase-logo.png" class="company-logo"
+                                 alt="BugBase Logo — Aarav Shah Global Rank #25 Ethical Hacker"
+                                 loading="lazy" width="60" height="60">
+                            <span class="badge">BugBase</span>
+                        </div>
+                        <h3>Global Rank #25</h3><p>Ranked <strong>#25 globally on Bugbase</strong> (2024) for responsibly reporting real-world security vulnerabilities.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="100" role="listitem"
+                     style="--proof-img: url('img/0xRA-proof.png');"
+                     aria-label="0xRA Hackers Community Founder — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/0xRA-proof.png" class="company-logo"
+                                 alt="0xRA Hackers — International Cybersecurity Community Founded by Aarav Shah"
+                                 loading="lazy" width="60" height="60">
+                            <span class="badge">0xRA Hackers</span>
+                        </div>
+                        <h3>Community Founder</h3><p>Founded and lead <strong>0xRA Hackers</strong>, an ethical hacking community with <strong>3,500+ members</strong>. Mentoring beginners in web application security, penetration testing and responsible disclosure.</p><br>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="200" role="listitem"
+                     style="--proof-img: url('img/GDG-proof.png');"
+                     aria-label="GDG SVIT Cybersecurity Lead — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/gdglogo.webp" class="company-logo"
+                                 alt="Google Developer Groups (GDG) logo — Aarav Shah, Cyber Security Lead at GDG SVIT"
+                                 loading="lazy" decoding="async" width="60" height="60">
+                            <span class="badge">GDG</span>
+                        </div>
+                        <h3>Cyber Security Lead &amp; Speaker</h3><p>Deliver hands-on cybersecurity workshops to <strong>100+ participants</strong> as the <strong>Cyber Security Lead at GDG SVIT</strong>. Speaker at the Cloud.Secure event, demonstrating live web vulnerabilities and secure coding.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="250" role="listitem"
+                     style="--proof-img: url('img/GDGBaroda.webp');"
+                     aria-label="Agent-2 selected in GDG Baroda Top Projects 2026 — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/gdglogo.webp" class="company-logo"
+                                 alt="Google Developer Groups (GDG) logo — Agent-2 selected in GDG Baroda Top Projects 2026"
+                                 loading="lazy" decoding="async" width="60" height="60">
+                            <span class="badge">GDG Baroda 2026</span>
+                        </div>
+                        <h3>Agent-2 — Top Projects 2026</h3><p><strong>Agent-2</strong> was selected among the <strong>Top Projects of GDG Baroda 2026</strong> for its technical execution and real-world impact.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="300" role="listitem"
+                     style="--proof-img: url('img/Phonpe-proof.png');"
+                     aria-label="PhonePe Hall of Fame $250 Bounty — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/phonepe-logo.png" class="company-logo"
+                                 alt="PhonePe Logo — Aarav Shah Hall of Fame $250 Bug Bounty"
+                                 loading="lazy" width="60" height="60">
+                            <span class="badge">PhonePe</span>
+                        </div>
+                        <h3>PhonePe Hall of Fame</h3><p>Identified and responsibly disclosed a critical security vulnerability. Awarded a <strong>$250 bounty</strong> and an appreciation note.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="400" role="listitem"
+                     style="--proof-img: url('img/TATA-proof.jpg');"
+                     aria-label="Tata Motors Hall of Fame — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/TATA-logo.png" class="company-logo"
+                                 alt="Tata Motors Logo — Aarav Shah Hall of Fame Security Recognition"
+                                 loading="lazy" width="60" height="60">
+                            <span class="badge">Tata Motors</span>
+                        </div>
+                        <h3>Tata Motors Hall of Fame</h3><p>Recognized for identifying severe vulnerabilities within <strong>Tata Motors'</strong> digital infrastructure, earning a spot in their Hall of Fame.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+            
+            <article class="project-card" data-aos="fade-up" data-aos-delay="400" role="listitem"
+                     style="--proof-img: url('img/Defronix-proof.png');"
+                     aria-label="Defronix Appreciation letter — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/Defronix-logo.jpg" class="company-logo"
+                                 alt="Defronix Logo Defronix Appreciation letter — Aarav Shah "
+                                 loading="lazy" width="60" height="60">
+                            <span class="badge">Defronix</span>
+                        </div>
+                        <h3>Hall of Fame &amp; Appreciation Letter</h3><p>Reported <strong>2 critical vulnerabilities</strong> in LEA-based software (Law Enforcement Agency) for <strong>Defronix Security</strong> in 2026, earning an appreciation letter.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="500" role="listitem"
+                     style="--proof-img: url('img/Airmeet-proof.png');"
+                     aria-label="Airmeet Hall of Fame — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/Airmeet-logo.png" class="company-logo"
+                                 alt="Airmeet Logo — Aarav Shah Hall of Fame Security Recognition"
+                                 loading="lazy" width="60" height="60">
+                            <span class="badge">Airmeet</span>
+                        </div>
+                        <h3>Airmeet Hall of Fame</h3><p>Identified and reported a critical vulnerability, preventing unauthorized access to sensitive user data.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="500" role="listitem"
+                     style="--proof-img: url('img/Acko-proof.png');"
+                     aria-label="Acko Hall of Fame — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <img src="assets/img/Acko-logo.png" class="company-logo"
+                                 alt="Acko Logo — Aarav Shah Hall of Fame API Key Vulnerability"
+                                 loading="lazy" width="60" height="60">
+                            <span class="badge">Acko</span>
+                        </div>
+                        <h3>ACKO Hall of Fame</h3><p>Identified and reported sensitive information disclosure through leaked API keys in a public JavaScript file.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="600" role="listitem"
+                     style="--proof-img: url('img/meciawin.jpeg');"
+                     aria-label="Mecia Hacks 3.0 Second Rank for Agent-2 — Aarav Shah">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <i class="fas fa-trophy company-icon" style="color:#FFCA28;" aria-hidden="true"></i>
+                            <span class="badge">Mecia Hacks 3.0</span>
+                        </div>
+                        <h3>2nd Rank — Agent-2</h3><p>Won <strong>2nd place at Mecia Hacks 3.0, SVIT Vasad (2026)</strong> for Agent-2, a self-hosted AI development agent for coding and security testing.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card is-disabled" data-aos="fade-up" data-aos-delay="600" role="listitem"
+                     style="--proof-img: url('img/Triphof.jpeg');"
+                     aria-label="Trip.com Hall of Fame — Stored XSS $200 bounty — Aarav Shah" aria-hidden="true">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <i class="fas fa-plane company-icon" style="color:#287dfa;" aria-hidden="true"></i>
+                            <span class="badge">Trip.com</span>
+                        </div>
+                        <h3>Trip.com Hall of Fame</h3><p>Responsibly disclosed a <strong>stored XSS</strong> vulnerability on Trip.com and was awarded a <strong>$200 bounty</strong> along with Hall of Fame recognition.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <article class="project-card is-disabled" data-aos="fade-up" data-aos-delay="600" role="listitem"
+                     style="--proof-img: url('img/SVIT.jpg');"
+                     aria-label="GTU Hall of Fame — Aarav Shah" aria-hidden="true">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <i class="fas fa-graduation-cap company-icon" style="color:#7952b3;" aria-hidden="true"></i>
+                            <span class="badge">GTU</span>
+                        </div>
+                        <h3>GTU Hall of Fame</h3><p>Discovered <strong>2 authentication bypass vulnerabilities</strong> on the <strong>GTU portal</strong>, earning a place in the Gujarat Technological University Hall of Fame.</p>
+                    </div>
+                    <div class="card-back" aria-hidden="true"></div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ── Projects ──────────────────────────────────────────────── -->
+    <section id="projects" aria-label="Featured Projects by Aarav Shah">
+        <header class="section-header" data-aos="fade-up">
+            <h2>Featured <span>Projects</span></h2>
+        </header>
+        <div class="projects-list" id="projectsList" role="list"></div>
+    </section>
+
+    <!-- ── Institutional Recognition ─────────────────────────────── -->
+    <div class="recognition-container" data-aos="zoom-in" data-aos-delay="500"
+         role="region" aria-label="SVIT Vasad Institutional Recognition of Aarav Shah">
+        <h3>Institutional <span>Recognition (SVIT Vasad)</span></h3>
+        <div class="image-wrapper">
+            <img src="assets/img/SVIT.jpg" loading="lazy" decoding="async"
+                 alt="SVIT Vasad Cybersecurity Champions — Aarav Shah (aaravshah1311) recognised as top cybersecurity student at Sardar Vallabhbhai Patel Institute of Technology"
+                 width="900" height="600">
+        </div>
+        <a class="recognition-link" href="https://www.linkedin.com/posts/cybersecuritychampions-proudmoment-halloffame-share-7313130758330617856-zLUN/" target="_blank" rel="noopener noreferrer" aria-label="View SVIT Vasad's LinkedIn post featuring Aarav Shah's cybersecurity achievement">
+            <i class="fab fa-linkedin" aria-hidden="true"></i> View SVIT's LinkedIn feature
+        </a>
+    </div>
+
+    <!-- ── Invitation Carousel ────────────────────────────────────── -->
+    <div class="carousel-section" data-aos="fade-up"
+         role="region" aria-label="Companies that invited Aarav Shah to perform security testing">
+        <h3>Received Invitations to Hack From</h3>
+        <div class="carousel-track-container" aria-hidden="true">
+            <div class="carousel-track">
+                <div class="carousel-item"><i class="fas fa-bolt" aria-hidden="true"></i> PhonePe</div>
+                <div class="carousel-item"><i class="fas fa-university" aria-hidden="true"></i> HDFC Bank</div>
+                <div class="carousel-item"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i> ClearTax</div>
+                <div class="carousel-item"><i class="fas fa-shopping-cart" aria-hidden="true"></i> Flipkart</div>
+                <div class="carousel-item"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Locus</div>
+                <div class="carousel-item"><i class="fas fa-mobile-alt" aria-hidden="true"></i> MYVI</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-bolt" aria-hidden="true"></i> PhonePe</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-university" aria-hidden="true"></i> HDFC Bank</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i> ClearTax</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-shopping-cart" aria-hidden="true"></i> Flipkart</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Locus</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-mobile-alt" aria-hidden="true"></i> MYVI</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-bolt" aria-hidden="true"></i> PhonePe</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-university" aria-hidden="true"></i> HDFC Bank</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i> ClearTax</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-shopping-cart" aria-hidden="true"></i> Flipkart</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Locus</div>
+                <div class="carousel-item" aria-hidden="true"><i class="fas fa-mobile-alt" aria-hidden="true"></i> MYVI</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── Contact ────────────────────────────────────────────────── -->
+    <section id="contact" aria-label="Contact Aarav Shah"
+             itemscope itemtype="https://schema.org/ContactPage">
+        <header class="section-header" data-aos="fade-up"><h2>Get In <span>Touch</span></h2></header>
+        <div class="contact-container">
+            <address class="contact-info" data-aos="fade-right"
+                     itemscope itemtype="https://schema.org/Person" style="font-style:normal;">
+                <h3>Let's Secure the Future</h3>
+                <p>Open to collaborations, bug bounty programs, and security research opportunities in India and Globally.</p>
+                <div class="contact-item" itemprop="telephone">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    <span><a href="tel:+919426705633" aria-label="Call Aarav Shah" style="color:inherit;text-decoration:none;">+91 9426705633</a></span>
+                </div>
+                <div class="contact-item" itemprop="email">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    <span><a href="mailto:ap.aaravshah1311@gmail.com" aria-label="Email Aarav Shah" style="color:inherit;text-decoration:none;">ap.aaravshah1311@gmail.com</a></span>
+                </div>
+                <div class="contact-item"
+                     itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                    <span><span itemprop="addressRegion">Gujarat</span>, <span itemprop="addressCountry">India</span></span>
+                </div>
+            </address>
+
+             <form class="contact-form" data-aos="fade-left" action="https://formsubmit.co/ap.aaravshah1311@gmail.com" method="POST" aria-label="Contact form — Send message to Aarav Shah">
+
+                <!-- Honeypot — must be present and hidden -->
+                <input type="text" name="company" value=""style="display:none" tabindex="-1" autocomplete="off">
+
+                <div class="form-group">
+                    <label for="contactName" class="sr-only">Your Name</label>
+                    <input type="text" name="name" id="contactName" placeholder="Your Name"
+                           aria-label="Your Name" required autocomplete="name"
+                           oninput="clearNameError()">
+                    <span id="name-error" class="error-msg" role="alert" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail" class="sr-only">Your Email</label>
+                    <input type="email" name="email" id="contactEmail" placeholder="Your Email"
+                           aria-label="Your Email" required autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message" class="sr-only">Your Message</label>
+                    <textarea id="contact-message" name="message" rows="5" placeholder="Message"
+                              aria-label="Your Message" required></textarea>
+                    <button type="button" class="ai-magic-btn" onclick="draftEmail()"
+                            aria-label="Draft message with AI assistant" title="Draft with AI">
+                        <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <button type="submit" class="submit-btn-cyan" aria-label="Send message">
+                    Send Message <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+            
+        </div>
+    </section>
+
+    <!-- ── Floating Buttons ───────────────────────────────────────── -->
+    <div class="floating-buttons-container" aria-label="Quick action buttons">
+        <button class="chat-toggle" onclick="toggleChat()" aria-label="Chat with AI — Ask.ai by Aarav Shah" aria-haspopup="dialog" aria-expanded="false">
+            <i class="fas fa-comment-dots" aria-hidden="true"></i>
+        </button>
+        <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to Top">
+            <i class="fas fa-arrow-up" aria-hidden="true"></i>
+        </a>
+    </div>
+
+    <!-- ── Chat Window ────────────────────────────────────────────── -->
+    <div class="chat-window" id="chatWindow" role="dialog" aria-modal="true" aria-label="Ask.ai — Aarav Shah AI Assistant">
+        <div class="chat-header">
+            <h4><i class="fas fa-robot" aria-hidden="true"></i> Ask.ai (Dev by Aarav)</h4>
+            <button class="chat-close" onclick="toggleChat()" aria-label="Close Chat"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+        </div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite">
+            <div class="message bot">Hello! I'm Ask.ai, developed by Aarav Shah. Ask me anything about his skills, awards, or projects!</div>
+            <div class="chat-quick-actions" aria-label="Quick chat prompts">
+                <span class="quick-chip" onclick="sendQuickPrompt('What are your top skills? 🛠️')" role="button" tabindex="0" aria-label="Ask about skills">Skills 🛠️</span>
+                <span class="quick-chip" onclick="sendQuickPrompt('Show me your awards 🏆')" role="button" tabindex="0" aria-label="Ask about awards">Awards 🏆</span>
+                <span class="quick-chip" onclick="sendQuickPrompt('How can I hire you? 🤝')" role="button" tabindex="0" aria-label="Ask about hiring">Hire Me 🤝</span>
+            </div>
+        </div>
+        <button class="chat-scroll-bottom" id="chatScrollBottom" onclick="scrollToBottom()" aria-label="Scroll to latest message"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+        <div class="chat-input-area">
+            <label for="chatInput" class="sr-only">Type your message</label>
+            <input type="text" id="chatInput" class="chat-input" placeholder="Ask something..."
+                   aria-label="Type your message to Ask.ai" onkeypress="handleEnter(event)" autocomplete="off">
+            <button class="chat-send" onclick="sendMessage()" aria-label="Send message">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- ── Footer ─────────────────────────────────────────────────── -->
+     <footer>
+        <div class="footer-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="footer-content">
+            <div class="footer-left"></div> 
+            <div class="footer-center">&copy; 2026 Aarav Programmers | @aaravshah1311 | All Rights Reserved</div>
+            <div class="footer-right">
+                <a href="https://in.linkedin.com/in/aaravshah1311" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/aaravshah1311" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                <a href="mailto:ap.aaravshah1311@gmail.com" class="footer-icon" aria-label="Send Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ── Scripts ────────────────────────────────────────────────── -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.8/dist/purify.min.js"></script>
+    <script src="assets/script.js?v=20261127-4"></script>
+    <script src="assets/projects.js?v=20261127-4"></script>
+
+    
+</body>
 </html>
